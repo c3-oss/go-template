@@ -1,13 +1,23 @@
-# go-template
+[![CI][ci-shield]][ci-url]
+[![Release][release-shield]][release-url]
+[![GitHub tag][tag-shield]][tag-url]
 
-[![CI](https://github.com/c3-oss/go-template/actions/workflows/ci.yml/badge.svg)](https://github.com/c3-oss/go-template/actions/workflows/ci.yml)
-[![Release](https://github.com/c3-oss/go-template/actions/workflows/release.yml/badge.svg)](https://github.com/c3-oss/go-template/actions/workflows/release.yml)
-[![License: CC0 1.0](https://img.shields.io/badge/license-CC0%201.0-lightgrey.svg)](LICENSE)
+# `go-template`
+
+> a starting point for Go projects with CI and release automation
 
 A starting point for Go projects in the `c3-oss` org. Captures the
 toolchain, hooks, CI/CD, release, security scanning, and agent
 integrations already battle-tested across `prosa`, `nfe`, and
 `lastfm-webp-widgets`.
+
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/go-template/ci.yml?label=ci&logo=github&style=flat-square
+[ci-url]: https://github.com/c3-oss/go-template/actions/workflows/ci.yml
+[release-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/go-template/release.yml?label=release&logo=github&style=flat-square
+[release-url]: https://github.com/c3-oss/go-template/actions/workflows/release.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/go-template.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/go-template/tags
+
 
 ## What you get
 
@@ -31,6 +41,7 @@ integrations already battle-tested across `prosa`, `nfe`, and
 - **Agent-aware**: `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.codex/`, and a
   devcontainer config ready to extend.
 
+
 ## Using this template
 
 Click **Use this template** on GitHub, clone the new repo, then:
@@ -52,6 +63,7 @@ just ci
 Commit the rename (`chore(setup): rename template to <name>`) and you're ready
 to develop.
 
+
 ## Quick reference
 
 ```bash
@@ -69,6 +81,14 @@ just docker-build  # build the local Docker image
 
 See [`AGENTS.md`](AGENTS.md) for the canonical project guide.
 
+
+## Documentation map
+
+[Documentation index](docs/README.md)
+
+For repository conventions and local checks, see [`AGENTS.md`](AGENTS.md).
+
+
 ## License
 
 To the extent possible under law, [Caian Ertl][me] has waived __all copyright
@@ -79,6 +99,6 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 [kopimi]: https://kopimi.com
